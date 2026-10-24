@@ -22,13 +22,13 @@
 
 
 # Methods
-## Constructor
-### Description
+### Constructor
+#### Description
 - Return type: void
 - Privacy: public
 - Parameter(s): `boolean now`
 
-### Process of operations
+#### Process of operations
 1. Initialize `this.datum` with a constructor call to `ArrayList<String>();`
 2. Create a `LocalDate` object named `rightNowGreg` equal to `LocalDate.now()`
 3. Create a `LocalDate` object named `startingGreg` equal to `LocalDate.of(1970, 8, 13)`
@@ -40,7 +40,15 @@
 ***
 
 ## Setters and Getters
-- []()
+### calcStardate()
+#### Description
+- Return type:
+- Privacy:
+- Parameter(s): 
+
+
+#### Process of operations
+1. 
 
 ## Formatters
 
