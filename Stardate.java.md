@@ -31,6 +31,28 @@
 
 
 ## `between`
+- Type: `Period`
+- Privacy: private
+- Mutability: mutable
+- Default value: null
+#### Purpose
+Holds the period object for the time between *zero day* and `this.todayGreg`
+
+## `SF`
+- Type: `long[]`
+- Privacy: private
+- Mutability: final
+- Value: {60, 3600, 108000, 38880000}
+#### Purpose
+Holds unit factors for converting between and calculating stardate units.
+
+## `GF`
+- Type: `long[]`
+- Privacy: private
+- Mutability: final
+- Value: {60, 3600, 86400, 31536000}
+#### Purpose
+Holds unit factors for converting between and calculating Gregorian calendar units.
 
 # Methods
 ### Constructor
