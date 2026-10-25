@@ -6,20 +6,31 @@
 - Type: `LocalDateTime`
 - Privacy: `private`
 - Mutability: final
-- Value: 
+- Default value: August 13th, 1970 @ 0h00m00s
 
 ## `zeroDayJules`
 - Type: `LocalDateTime`
 - Privacy: `private`
 - Mutability: final
-- Value: 
+- Default value: July 31st, 1970 @ 0h00m00s
 
 ## `Datum`
 - Type: `ArrayList<String>`
 - Privacy: 
 - Mutability: mutable
-- Value: No Default value. Formatted as [year, days, hours, ".", minutes, seconds]
+- Default value: No Default value. Formatted as [year, days, hours, ".", minutes, seconds]
+#### Purpose
 
+
+## `todayGreg`
+- Type: `LocalDateTime`
+- Privacy: private
+- Mutability: mutable
+- Default value: null
+#### Purpose
+
+
+## `between`
 
 # Methods
 ### Constructor
@@ -40,6 +51,28 @@
 ***
 
 ## Setters and Getters
+### `setDatum()`
+#### Description
+- Return type: `void`
+- Privacy: public
+- Parameter(s): `ArrayList<String> when`
+
+
+#### Process of operations
+1. 
+
+
+### `getGreg()`
+#### Description
+- Return type: `LocalDateTime`
+- Privacy: public
+- Parameters: none
+
+Returns `this.todayGreg`
+
+## Formatters
+
+## Calculation Overseers
 ### calcStardate()
 #### Description
 - Return type:
@@ -49,9 +82,4 @@
 
 #### Process of operations
 1. 
-
-## Formatters
-
-## Calculation Overseers
-
 ## Calculation *Steps*
