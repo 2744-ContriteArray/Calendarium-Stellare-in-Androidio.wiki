@@ -74,34 +74,71 @@ Holds unit factors for converting between and calculating Gregorian calendar uni
 
 ## Setters and Getters
 ### `setDatum()`
-#### Description
 - Return type: `void`
 - Privacy: public
 - Parameter(s): `ArrayList<String> when`
-
+#### Description
 
 #### Process of operations
 1. 
 
 
 ### `getGreg()`
-#### Description
 - Return type: `LocalDateTime`
 - Privacy: public
 - Parameters: none
-
+#### Description
 Returns `this.todayGreg`
 
 ## Formatters
 
 ## Calculation Overseers
-### calcStardate()
-#### Description
+### `calcStardate()`
 - Return type:
 - Privacy:
 - Parameter(s): 
-
+#### Description
 
 #### Process of operations
 1. 
+
+### `conv2Greg()`
+- Return type: 
+- Privacy: 
+- Parameter(s): 
+#### Description
+
+#### Process of operations
+1. 
+
+
 ## Calculation *Steps*
+### `conv2Gstep()`
+- Return type: `long`
+- Privacy: private
+- Parameter(s): `int[] S_n`, `int iter`
+#### Description
+Acts as a step along the recursive process of calculating the Gregorian date from S_t (Total seconds in the period).
+
+#### Process of operations
+1. 
+
+### `euc2JulesREC()`
+- Return type: `int[]`
+- Privacy: private
+- Parameter(s): `long S_t`, `@NonNull int[] jules`, `int iter`
+#### Description
+Acts as a step along the recursive process of calculating the Julian date from S_t (Total seconds in the period).
+
+#### Process of operations
+1. 
+
+### `euc2StarREC()`
+- Return type: `int[]`
+- Privacy: private
+- Parameter(s): `long S_t`, `int[] stellaris`, `int iter`
+#### Description
+Acts as a step along the recursive process of calculating the Stardate from the S_t (Total seconds in the period).
+
+#### Process of operations
+1. 
